@@ -1,0 +1,4 @@
+- Recent sales = at least one sale in last 30 days
+- One primary supplier per product (simplified)
+- Stockout estimation based on average daily sales
+- Threshold stored per product type
